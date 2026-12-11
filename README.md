@@ -15,12 +15,6 @@
 
 Most people who depend on AI will never read a paper about it. I build machine learning systems they can inspect, challenge, and rely on, and I test every idea against real data before calling it ready.
 
-## 🔭 What I'm working on
-
-- 🧪 **PayPilot AI** (in development): an AI financial assistant concept for freelancers, built for the PayPal AI Hackathon 2026.
-- 📡 **Research proposal** (in preparation): reinforcement-learning-based routing for networks with no infrastructure.
-- 🛡️ **ScamShield AI** (submitted concept): a multilingual fraud-protection assistant for Allied Bank's 5th Fintech Hackathon 2026.
-
 ## 🌱 Currently strengthening
 
 Deep learning, NLP, GPU-accelerated inference, and parallel and distributed computing.
